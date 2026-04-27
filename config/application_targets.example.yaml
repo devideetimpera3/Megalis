@@ -1,0 +1,15 @@
+# Define target sites and selectors for auto-apply.
+# You must inspect each page and adapt selectors.
+targets:
+  - name: "Example Careers"
+    url: "https://example.com/jobs/123/apply"
+    fields:
+      full_name: "input[name='name']"
+      email: "input[name='email']"
+      phone: "input[name='phone']"
+      location: "input[name='location']"
+      cover_letter: "textarea[name='cover_letter']"
+    uploads:
+      resume: "input[type='file'][name='resume']"
+      certificates: "input[type='file'][name='certs']"
+    submit: "button[type='submit']"
